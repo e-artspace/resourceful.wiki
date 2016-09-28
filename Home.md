@@ -9,6 +9,7 @@
 
 
 ## To learn:
+- how to stay aligned with jdesrosiers/resourceful project
 - JSON Hyper-Schema
 - test json-browser with resources protected by http basic authentication and https
 - know more about json-browser project
