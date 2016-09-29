@@ -1,8 +1,12 @@
 # Welcome to the resourceful wiki!
 
+## Functional differences with upstream project:
+- if id field is present in the item, this is used to build the file name and the object key
+
 ## To do :
+- throw exception if posting an item with an id already existing
 - add resource container list to CRUD controller
-- use env varrs for customizing example data dir ad debug
+- use env vars for customizing example data dir ad debug
 - add a simple acceptance test suite with Postman
 - align with newer phpunit
 - add a functional test suite (with Silex WebTestCase)
