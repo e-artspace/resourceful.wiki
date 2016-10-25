@@ -1,4 +1,4 @@
-## This package
+## In his package
 tests are in a separate tests directory (outside "src")
 
 ### Why
@@ -8,7 +8,7 @@ tests are in a separate tests directory (outside "src")
 Drawback: scrutinize can't find errors in test codd (eg. Dead code in tests not detected)
 
 
-##The original package
+## In the original package
 test classes are in a subdirectory of src tree
 ### Why
 I do not know
