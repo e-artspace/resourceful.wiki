@@ -1,5 +1,3 @@
-# inheritance vs composition
-
 ## This package choice
 The variable scope changed from "private" to "protected" inside classes.
 
