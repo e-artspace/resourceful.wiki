@@ -4,8 +4,8 @@
 - if id field is present in the item, this is used as base file name (i.e. the object key). It throws an exception if you post an item with an id that already exists.
 
 ## Conceptual/structural differences
-- use "inheritance over composition principle" instead of "composition over inheritance principle" [see discussion](inheritance vs composition)
-- segregation of tests
+- use ["inheritance over composition principle" instead of "composition over inheritance principle"](inheritance vs composition)
+- [segregation of tests](segregation of tests)
 
 ## To learn:
 - JSON Hyper-Schema
