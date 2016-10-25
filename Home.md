@@ -1,21 +1,22 @@
 # Welcome to the resourceful wiki!
 
-## Functional differences with upstream project:
-- if id field is present in the item, this is used to build the file name and the object key
+## Functional differences with the upstream project:
+- if id field is present in the item, this is used as base file name (i.e. the object key). It throws an exception if you post an item with an id that already exists.
 
-## To do :
-- throw exception if posting an item with an id already existing
-- add resource container list to CRUD controller
+## Conceptual/structural differences
+- use "inheritance over composition principle" instead of "composition over inheritance principle" [see discussion](inheritance vs composition)
+- segregation of tests
+
+## To do  
 - use env vars for customizing example data dir ad debug
 - add a simple acceptance test suite with Postman
-- align with newer phpunit
 - add a functional test suite (with Silex WebTestCase)
 
-
 ## To learn:
-- how to stay aligned with jdesrosiers/resourceful project
 - JSON Hyper-Schema
 - test json-browser with resources protected by http basic authentication and https
 - know more about json-browser project
 - JSON Hyper-Schema vs swagger vs blueprint (see [this gist](https://gist.github.com/mtsmfm/341968bb8f2d18fcc250a4e0440db938))
+- "composition over inheritance" principle
+- "dependency elimination principle"
 
