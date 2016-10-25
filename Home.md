@@ -1,4 +1,5 @@
-# Welcome to the resourceful wiki!
+# Tracking change reasons
+This file tracks the main changes toward the [upstream project] (https://github.com/jdesrosiers/resourceful) and their reasons.
 
 ## Functional differences with the upstream project:
 - if id field is present in the item, this is used as base file name (i.e. the object key). It throws an exception if you post an item with an id that already exists.
