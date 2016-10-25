@@ -7,6 +7,9 @@
 - use ["inheritance over composition principle" instead of "composition over inheritance principle"](inheritance vs composition)
 - [segregation of tests](segregation of tests)
 
+## Other changes
+- vagrant file added to promote a reference development and test environment.
+
 ## To learn:
 - JSON Hyper-Schema
 - test json-browser with resources protected by http basic authentication and https
