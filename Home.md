@@ -7,11 +7,6 @@
 - use "inheritance over composition principle" instead of "composition over inheritance principle" [see discussion](inheritance vs composition)
 - segregation of tests
 
-## To do  
-- use env vars for customizing example data dir ad debug
-- add a simple acceptance test suite with Postman
-- add a functional test suite (with Silex WebTestCase)
-
 ## To learn:
 - JSON Hyper-Schema
 - test json-browser with resources protected by http basic authentication and https
