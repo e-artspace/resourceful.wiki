@@ -7,6 +7,8 @@ This file tracks the main changes toward the [upstream project] (https://github.
 ## Conceptual/structural differences
 - use ["inheritance over composition principle" instead of "composition over inheritance principle"](inheritance vs composition)
 - [segregation of tests](segregation of tests)
+- better silex conformance
+- dependency management through container only
 
 ## Other changes
 - vagrant file added to promote a reference development and test environment.
