@@ -5,13 +5,14 @@ This file tracks the main changes toward the [upstream project] (https://github.
 - if id field is present in the item, this is used as base file name (i.e. the object key). It throws an exception if you post an item with an id that already exists.
 
 ## Conceptual/structural differences
-- use ["inheritance over composition principle" instead of "composition over inheritance principle"](inheritance vs composition)
+- use more ["inheritance friend" interface](inheritance vs composition)
 - [segregation of tests](segregation of tests)
 - better silex conformance
-- dependency management through container only
+- dependency management mainly through container only
 
 ## Other changes
 - vagrant file added to promote a reference development and test environment.
+- smoke tests with postman
 
 ## To learn:
 - JSON Hyper-Schema
