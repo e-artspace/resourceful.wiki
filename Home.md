@@ -20,6 +20,6 @@ This file tracks the main changes toward the [upstream project] (https://github.
 - know more about json-browser project
 - JSON Hyper-Schema vs swagger vs blueprint (see [this gist](https://gist.github.com/mtsmfm/341968bb8f2d18fcc250a4e0440db938))
 - "composition over inheritance" principle
-- "dependency elimination principle" (read [this](http://qualityisspeed.blogspot.it/2014/09/beyond-solid-dependency-elimination.html) and [this](https://www.amazon.com/Design-Patterns-Elements-Reusable-Object-Oriented/dp/0201633612)
+- "dependency elimination principle" (read [this](http://qualityisspeed.blogspot.it/2014/09/beyond-solid-dependency-elimination.html) and [this](https://www.amazon.com/Design-Patterns-Elements-Reusable-Object-Oriented/dp/0201633612))
 - [Composition vs. Inheritance: How to Choose?](https://www.thoughtworks.com/insights/blog/composition-vs-inheritance-how-choose)
 
