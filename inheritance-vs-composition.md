@@ -31,10 +31,8 @@ class CrudlControllerProvider extends CrudControllerProvider
 ```
 
 
-## The original package choice
-The original implementation follows the Composition over inheritance
+## The original package choice  (answer by by jdesrosiers)
 
-### Why (answer by by jdesrosiers)
 1. It makes evolving the library easier. If I make these protected, it becomes part of the public API that I can't change without breaking backwards compatibility. I prefer to leave things inaccessible until there is a compelling reason to do otherwise. Usually it turns out that there is a better way to handle the problem than exposing inner variables. If there are issues, it's usually an indication that something needs to be refactored rather than something needs to be exposed.
 
 1. Composition over inheritance. I tend to design my code around this decades old adage. I use inheritance only when I have a compelling reason to do so. Everything else, I lock down because they are not intended to be extended. In a way, I'm also encouraging users of the system to also follow the "composition over inheritance" approach. The goal is to write classes as small, decoupled, and cohesive as possible so they are like building blocks and there is no need for inheritance.
