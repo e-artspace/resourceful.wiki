@@ -4,7 +4,7 @@ This file tracks the main changes toward the [upstream project] (https://github.
 - if id field is present in the item, this is used as base file name (i.e. the object key). It throws an exception if you post an item with an id that already exists.
 
 # Structural differences
-- better reusability an ["inheritance friend" interface](inheritance vs composition)
+- different approach to pachage reusability ([see this discussion](https://github.com/jdesrosiers/resourceful/issues/3))
 - [segregation of tests](segregation of tests)
 - full silex 2.0 conformance
 - better use of "inversion of control" design pattern
